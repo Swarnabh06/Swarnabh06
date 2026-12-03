@@ -128,11 +128,11 @@ More projects: [Hotel Management System](https://github.com/Swarnabh06/Hotel-Mna
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#65](https://github.com/Shriram-Traders/AgarwalOnline/pull/65) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
-2. 💪 Opened PR [#65](https://github.com/Shriram-Traders/AgarwalOnline/pull/65) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
-3. 🎉 Merged PR [#64](https://github.com/Shriram-Traders/AgarwalOnline/pull/64) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
-4. 💪 Opened PR [#64](https://github.com/Shriram-Traders/AgarwalOnline/pull/64) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
-5. 🎉 Merged PR [#63](https://github.com/Shriram-Traders/AgarwalOnline/pull/63) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
+1. 💪 Opened PR [#4](https://github.com/Swarnabh06/SKILLARENA/pull/4) in [Swarnabh06/SKILLARENA](https://github.com/Swarnabh06/SKILLARENA)
+2. 🎉 Merged PR [#65](https://github.com/Shriram-Traders/AgarwalOnline/pull/65) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
+3. 💪 Opened PR [#65](https://github.com/Shriram-Traders/AgarwalOnline/pull/65) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
+4. 🎉 Merged PR [#64](https://github.com/Shriram-Traders/AgarwalOnline/pull/64) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
+5. 💪 Opened PR [#64](https://github.com/Shriram-Traders/AgarwalOnline/pull/64) in [Shriram-Traders/AgarwalOnline](https://github.com/Shriram-Traders/AgarwalOnline)
 <!--END_SECTION:activity-->
 
 ---
